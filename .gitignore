@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Exclude large/private directories
+ART/
+Kokoro-FastAPI/
+models/RVC-commo/
+models/kokoro-v0_19.onnx
+models/voices.bin
+models/interjections/
+rvc-docker/
+data/
+
+# RVC model files (too large for git, download separately)
+models/rvc/*.pth
+models/rvc/*.index
+
+# Keep the rvc directory structure
+!models/rvc/.gitkeep
+
+# Temp files
+*.wav
+*.mp3
+test.*
+uv.lock

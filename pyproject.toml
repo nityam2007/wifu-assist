@@ -1,0 +1,18 @@
+[project]
+name = "wifu-assist"
+version = "0.6.0"
+description = "Lite Local Anime Assistant - PNGTuber-style desktop AI"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "av<16",
+    "faster-whisper>=1.2.1",
+    "httpx>=0.27.0",
+    "rvc-python>=0.1.5",
+    "numpy<2.0.0",
+    "ollama>=0.6.1",
+    "pillow>=10.0.0",
+    "scipy>=1.11.0",
+    "sounddevice>=0.5.0",
+    "soundfile>=0.13.0",
+]
